@@ -14,12 +14,12 @@ public class TransactionManager {
         this.collection = db.getCollection("transactions"); [cite: 78]
     }
 
-    // Spremanje transakcije u bazu [cite: 80, 117]
+
     public void addTransaction(Transaction t) {
         collection.insertOne(t.toDocument()); [cite: 82]
     }
 
-    // Dohvaćanje svih transakcija iz baze [cite: 83, 117]
+
     public ArrayList<Transaction> getAllTransactions() {
         ArrayList<Transaction> list = new ArrayList<>();
         MongoCursor<Document> cursor = collection.find().iterator(); [cite: 84]
