@@ -21,7 +21,6 @@ public class FinanceTrackerForm {
         loadDataIntoTable(); [cite: 149]
         updateSummary(); [cite: 150]
 
-        // Akcija na klik dugmeta "Dodaj"
         addButton.addActionListener(e -> {
             try {
                 String type = (String) typeCombo.getSelectedItem(); [cite: 153]
@@ -36,11 +35,9 @@ public class FinanceTrackerForm {
                 Transaction t = new Transaction(type, amount, description); [cite: 161]
                 manager.addTransaction(t); [cite: 162]
 
-                // Osvježi prikaz [cite: 163]
                 loadDataIntoTable();
                 updateSummary();
 
-                // Očisti polja [cite: 171]
                 amountField.setText("");
                 descriptionField.setText("");
 
